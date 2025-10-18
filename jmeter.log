@@ -1,0 +1,56 @@
+2025-10-18 18:38:46,789 INFO o.a.j.u.JMeterUtils: Setting Locale to en_IN
+2025-10-18 18:38:46,833 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2025-10-18 18:38:46,833 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: Version 5.6.3
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: java.version=16.0.1
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: os.name=Windows 10
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: os.arch=amd64
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: os.version=10.0
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: file.encoding=Cp1252
+2025-10-18 18:38:46,850 INFO o.a.j.JMeter: java.awt.headless=null
+2025-10-18 18:38:46,853 INFO o.a.j.JMeter: Max memory     =2092957696
+2025-10-18 18:38:46,853 INFO o.a.j.JMeter: Available Processors =8
+2025-10-18 18:38:46,869 INFO o.a.j.JMeter: Default Locale=English (India)
+2025-10-18 18:38:46,869 INFO o.a.j.JMeter: JMeter  Locale=English (India)
+2025-10-18 18:38:46,869 INFO o.a.j.JMeter: JMeterHome=C:\Users\ajitv\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3
+2025-10-18 18:38:46,869 INFO o.a.j.JMeter: user.dir  =C:\Users\ajitv\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin
+2025-10-18 18:38:46,871 INFO o.a.j.JMeter: PWD       =C:\Users\ajitv\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin
+2025-10-18 18:38:47,090 INFO o.a.j.JMeter: IP: 192.168.1.18 Name: DESKTOP-4B6D0BD FullName: 192.168.1.18
+2025-10-18 18:38:47,169 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2025-10-18 18:38:47,588 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: com.github.weisj.darklaf.DarkLaf:com.github.weisj.darklaf.theme.DarculaTheme
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-10-18 18:39:09,817 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-10-18 18:39:16,788 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-10-18 18:39:16,788 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-10-18 18:39:16,788 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-10-18 18:39:16,788 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-10-18 18:39:37,233 INFO o.a.j.s.FileServer: Default base='C:\Users\ajitv\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin'
+2025-10-18 18:39:37,233 INFO o.a.j.s.FileServer: Set new base='C:\Users\ajitv\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin'
+2025-10-18 18:39:37,690 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-10-18 18:39:37,730 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-10-18 18:39:37,732 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-10-18 18:39:40,967 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-10-18 18:39:40,967 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-10-18 18:39:40,967 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-10-18 18:39:40,973 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-10-18 18:39:40,973 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-10-18 18:39:41,097 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2025-10-18 18:39:41,152 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2025-10-18 18:39:41,152 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2025-10-18 18:39:41,152 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-10-18 18:39:41,152 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-10-18 18:39:41,157 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-10-18 18:39:41,157 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-10-18 18:39:41,157 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2025-10-18 18:39:41,176 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-4B6D0BD
+2025-10-18 18:39:41,192 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-10-18 18:39:41,947 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2025-10-18 18:39:41,947 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2025-10-18 18:39:41,949 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-10-18 18:39:41,949 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
